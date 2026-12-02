@@ -47,6 +47,8 @@ pandas
 
 matplotlib
 
+seaborn
+
 math
 
 statsmodels
